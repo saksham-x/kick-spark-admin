@@ -1,0 +1,9 @@
+import { Toaster as Sonner, type ToasterProps } from 'sonner';
+import { useTheme } from '@/context/ThemeContext';
+
+function Toaster(props: ToasterProps) {
+  const { theme } = useTheme();
+  return <Sonner theme={theme} position="top-right" richColors closeButton className="toaster group" {...props} />;
+}
+
+export { Toaster };
